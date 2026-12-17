@@ -1,6 +1,6 @@
 setuptools
 wheel
-pymdown-extensions~=13.1
+pymdown-extensions~=14.0
 pygments~=2.21
 mkdocs
 mkdocs-material
